@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ERSA Adli Bilişim ve Siber Güvenlik A.Ş</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #111;
+            color: #fff;
+        }
+
+        header {
+            background: #000;
+            padding: 20px;
+            text-align: center;
+            border-bottom: 2px solid #00ffcc;
+        }
+
+        header h1 {
+            margin: 0;
+            color: #00ffcc;
+        }
+
+        .container {
+            padding: 20px;
+        }
+
+        .services {
+            margin-bottom: 30px;
+        }
+
+        .services h2 {
+            color: #00ffcc;
+        }
+
+        .services ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .services li {
+            padding: 5px 0;
+        }
+
+        .form-box {
+            background: #1c1c1c;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        input, textarea, select {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border: none;
+            border-radius: 5px;
+        }
+
+        button {
+            background: #00ffcc;
+            border: none;
+            padding: 12px;
+            width: 100%;
+            font-weight: bold;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        button:hover {
+            background: #00ccaa;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+            background: #000;
+            font-size: 14px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>ERSA Adli Bilişim ve Siber Güvenlik A.Ş</h1>
+    <p>Bilgisayar | Telefon | Tablet Teknik Servis</p>
+</header>
+
+<div class="container">
+
+    <div class="services">
+        <h2>Hizmetlerimiz</h2>
+        <ul>
+            <li>✔ Telefon Tamiri</li>
+            <li>✔ Bilgisayar Bakım & Onarım</li>
+            <li>✔ Tablet Tamiri</li>
+            <li>✔ Veri Kurtarma</li>
+            <li>✔ Adli Bilişim Hizmetleri</li>
+            <li>✔ Siber Güvenlik Danışmanlığı</li>
+        </ul>
+    </div>
+
+    <div class="form-box">
+        <h2>Arıza Bildir</h2>
+
+        <form onsubmit="gonder(event)">
+            <input type="text" placeholder="Adınız Soyadınız" required>
+
+            <input type="text" placeholder="Telefon Numaranız" required>
+
+            <select required>
+                <option value="">Cihaz Türü Seç</option>
+                <option>Telefon</option>
+                <option>Bilgisayar</option>
+                <option>Tablet</option>
+            </select>
+
+            <input type="text" placeholder="Marka / Model" required>
+
+            <textarea placeholder="Arıza Açıklaması" rows="4" required></textarea>
+
+            <button type="submit">Gönder</button>
+        </form>
+    </div>
+
+</div>
+
+<footer>
+    © 2026 ERSA Adli Bilişim ve Siber Güvenlik A.Ş
+</footer>
+
+<script>
+    function gonder(e) {
+        e.preventDefault();
+        alert("Talebiniz alındı! En kısa sürede sizinle iletişime geçeceğiz.");
+    }
+</script>
+
+</body>
+</html>
